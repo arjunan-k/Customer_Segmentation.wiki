@@ -4,8 +4,8 @@ In this project, I have explored a sales dataset and performed various analyses 
 ## [SQL Query](https://github.com/arjunan-k/Customer_Segmentation/blob/main/Customer_Segmentation.md)
 ## RFM ANALYSIS
 * RFM is a data modeling method used to analyze customer value. 
-* It stands for Recency, Frequency, and Monetary which are the three metrics that describes the customers. 
-* It is a indexing technique that uses past purchase behaviour to segment customers.
+* It stands for Recency, Frequency, and Monetary which are the three metrics that describe the customers. 
+* It is an indexing technique that uses past purchase behaviour to segment customers.
 #### `Recency`
 * Last Order Date
 #### `Frequency`
@@ -21,8 +21,8 @@ SELECT CUSTOMERNAME, rfm_recency, rfm_frequency, rfm_monetary,
 	   WHEN rfm_cell_string in (133, 134, 143, 244, 334, 343, 344, 144) THEN 'Slipping Away'                    -- big spender, slipping away.
 	   WHEN rfm_cell_string in (311, 411, 331, 421, 412) THEN 'New Customer'                                    -- new customer.
 	   WHEN rfm_cell_string in (222, 223, 233, 322, 232, 234) THEN 'Potential Churners'                         -- probably leave the service.
-	   WHEN rfm_cell_string in (323, 333,321, 422, 332, 432, 423) THEN 'Active'                                 -- customer who buy often at low price.
-	   WHEN rfm_cell_string in (433, 434, 443, 444) THEN 'Loyal'                                                -- customer who buy regular at high price.
+	   WHEN rfm_cell_string in (323, 333,321, 422, 332, 432, 423) THEN 'Active'                                 -- customers who buy often at low price.
+	   WHEN rfm_cell_string in (433, 434, 443, 444) THEN 'Loyal'                                                -- customers who buy regularly at high price.
        END
 FROM #rfm
 ```
